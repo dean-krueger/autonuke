@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autonuke"
+  short_description: "Pre-review branches using gonuke patterns"
+  default_prompt: "Use $autonuke to review the current branch against main."
